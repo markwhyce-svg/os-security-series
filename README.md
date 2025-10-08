@@ -42,4 +42,4 @@ This lab series explores practical OS-level security techniques using both **Win
 
 ---
 
-> Built with real-world security threats and defenses in mind — by [Michael Akintuyosi](https://www.linkedin.com/in/michael-akintuyosi-025317183/)
+> 🔧 Built with curiosity, purpose, and passion to secure systems – by [Michael Akintuyosi](https://www.linkedin.com/in/michael-akintuyosi-025317183/)
